@@ -1,0 +1,37 @@
+name: Documentation or Template Issue
+description: Report unclear, incorrect, outdated, or broken project content.
+title: "[Issue]: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for helping improve the playbook. Do not include secrets or private project data."
+  - type: input
+    id: location
+    attributes:
+      label: File or section
+      description: Where did you find the issue?
+      placeholder: docs/GETTING-STARTED.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or unclear?
+      description: Describe the issue and its impact.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+      description: Optional proposed wording or fix.
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Playbook version
+      placeholder: 1.0.0
+    validations:
+      required: false

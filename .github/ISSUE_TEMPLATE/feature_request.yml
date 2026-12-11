@@ -1,0 +1,45 @@
+name: Improvement Proposal
+description: Suggest a framework, template, prompt, or example improvement.
+title: "[Proposal]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "For substantial changes, explain the problem and evidence before proposing a new process or document."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: Who is affected, and what is missing?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      description: What would you change?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and trade-offs
+      description: Practical experience, examples, benefits, risks, or alternatives.
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Framework / lifecycle
+        - Project templates
+        - AI collaboration
+        - Prompts
+        - Skills
+        - Quality / security
+        - Examples
+        - Translation
+        - Other
+    validations:
+      required: true
